@@ -1,6 +1,225 @@
 [
   {
     "journal_name": "Ecological Economics",
+    "title": "The paradox of decarbonization: Critical minerals and water stress",
+    "authors": [
+      "Issaka Dialga",
+      "Seynabou Gueye",
+      "Alexandre Mayol",
+      "Luc Désiré Omgba"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-04-01",
+    "publication_date_clean": "2027-04-01",
+    "volume": "254",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.ecolecon.2026.109326",
+    "url": "https://doi.org/10.1016/j.ecolecon.2026.109326",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Ecological Economics",
+    "title": "An epistemological look at how models shape resource futures: The case of biomass potential models",
+    "authors": [
+      "Clément Lasselin"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-04-01",
+    "publication_date_clean": "2027-04-01",
+    "volume": "254",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.ecolecon.2026.109333",
+    "url": "https://doi.org/10.1016/j.ecolecon.2026.109333",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Ecological Economics",
+    "title": "BOOK REVIEWS",
+    "authors": [
+      "Christopher Martin"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-04-01",
+    "publication_date_clean": "2027-04-01",
+    "volume": "254",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.ecolecon.2026.109329",
+    "url": "https://doi.org/10.1016/j.ecolecon.2026.109329",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Ecological Economics",
+    "title": "Open access resource use as a livelihoods safety net: revisiting the debate",
+    "authors": [
+      "Frances R. Homans",
+      "James E. Wilen"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-04-01",
+    "publication_date_clean": "2027-04-01",
+    "volume": "254",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.ecolecon.2026.109325",
+    "url": "https://doi.org/10.1016/j.ecolecon.2026.109325",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Ecological Economics",
+    "title": "Comparing ecological economics and employment relations perspectives on working time reduction: towards a joint research agenda",
+    "authors": [
+      "Gina Moran",
+      "Milena Büchs",
+      "Vera Trappmann"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-04-01",
+    "publication_date_clean": "2027-04-01",
+    "volume": "254",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.ecolecon.2026.109324",
+    "url": "https://doi.org/10.1016/j.ecolecon.2026.109324",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Ecological Economics",
+    "title": "Participation, compliance, and efficiency in agri-environmental schemes: evidence from a lab-in-the-field experiment in the Brazilian Amazon",
+    "authors": [
+      "Thiago F.R.S. Morello",
+      "Hernán D. Bejarano",
+      "Patricia C. Torres",
+      "Claudia Heck",
+      "Jaçanan E. F. Milani",
+      "Manoel Antunes"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-04-01",
+    "publication_date_clean": "2027-04-01",
+    "volume": "254",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.ecolecon.2026.109309",
+    "url": "https://doi.org/10.1016/j.ecolecon.2026.109309",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Ecological Economics",
+    "title": "Does renewable energy alleviate or deepen energy poverty? Evidence from utility arrears and inability to keep warm in 26 EU member states",
+    "authors": [
+      "Warunya Chaitarin",
+      "Chatchai Khiewngamdee"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-04-01",
+    "publication_date_clean": "2027-04-01",
+    "volume": "254",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.ecolecon.2026.109331",
+    "url": "https://doi.org/10.1016/j.ecolecon.2026.109331",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Ecological Economics",
+    "title": "What does agri-food system resilience stems from? A socio-metabolic perspective on shock-response strategies in two dairy chains from mainland and overseas France",
+    "authors": [
+      "Elisa Hittner Sánchez",
+      "Sophie Madelrieux",
+      "Thomas Nesme",
+      "Jonathan Vayssières"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-04-01",
+    "publication_date_clean": "2027-04-01",
+    "volume": "254",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.ecolecon.2026.109320",
+    "url": "https://doi.org/10.1016/j.ecolecon.2026.109320",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Ecological Economics",
+    "title": "Max-Neef’s ‘threshold hypothesis’ — Three decades later",
+    "authors": [
+      "Luis Valenzuela-Rivera",
+      "Roberto Pastén"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-04-01",
+    "publication_date_clean": "2027-04-01",
+    "volume": "254",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.ecolecon.2026.109323",
+    "url": "https://doi.org/10.1016/j.ecolecon.2026.109323",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Ecological Economics",
+    "title": "Spatial heterogeneity matters: Trade-off analysis of uniform vs. targeted policies to reduce nitrogen surplus in agriculture",
+    "authors": [
+      "Kaja Jurak",
+      "Christoph Müller",
+      "Andreas Musolff",
+      "Birgit Müller"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-04-01",
+    "publication_date_clean": "2027-04-01",
+    "volume": "254",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.ecolecon.2026.109310",
+    "url": "https://doi.org/10.1016/j.ecolecon.2026.109310",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Ecological Economics",
     "title": "Government positions and climate change: paradigmatic conflict versus consensus in environmental performance",
     "authors": [
       "Detlef Jahn"
@@ -713,6 +932,293 @@
     "doi": "10.1016/j.respol.2026.105666",
     "url": "https://doi.org/10.1016/j.respol.2026.105666",
     "collection_date": "2026-11-30",
+    "grade": "C",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Environmental Innovation and Societal Transitions",
+    "title": "Balancing top-down steering and bottom-up action: productive tensions and complementarities between mission-oriented innovation systems and ecosystems",
+    "authors": [
+      "Jinghan Li",
+      "Maral Mahdad",
+      "Cees Leeuwis",
+      "Laurens Klerkx"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-03-01",
+    "publication_date_clean": "2027-03-01",
+    "volume": "63",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.eist.2026.101244",
+    "url": "https://doi.org/10.1016/j.eist.2026.101244",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [
+      "ecosystem"
+    ],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Environmental Innovation and Societal Transitions",
+    "title": "A practice-based perspective on niche learning: insights from communities of practice for understanding learning across transition experiments",
+    "authors": [
+      "Luc F.M. van Summeren",
+      "Jasper G.W. van Dijk",
+      "Mieke M.A. van de Veerdonk"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-03-01",
+    "publication_date_clean": "2027-03-01",
+    "volume": "63",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.eist.2026.101242",
+    "url": "https://doi.org/10.1016/j.eist.2026.101242",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Environmental Innovation and Societal Transitions",
+    "title": "Capping resources to achieve sustainability: a post-growth scenario analysis",
+    "authors": [
+      "Dario Leoni",
+      "Andrew Jackson",
+      "Tim Jackson"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-03-01",
+    "publication_date_clean": "2027-03-01",
+    "volume": "63",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.eist.2026.101228",
+    "url": "https://doi.org/10.1016/j.eist.2026.101228",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [
+      "sustainability"
+    ],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Environmental Innovation and Societal Transitions",
+    "title": "Feeling closure: Strategising co-creation within and beyond capitalism in a German food policy council",
+    "authors": [
+      "Emma Haske",
+      "Eduardo Urias",
+      "Anne Loeber"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-03-01",
+    "publication_date_clean": "2027-03-01",
+    "volume": "63",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.eist.2026.101240",
+    "url": "https://doi.org/10.1016/j.eist.2026.101240",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Environmental Innovation and Societal Transitions",
+    "title": "Beyond scaling: territorial amplification of community-supported agriculture (CSA) in Germany",
+    "authors": [
+      "William Ying",
+      "Artem Korzhenevych"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-03-01",
+    "publication_date_clean": "2027-03-01",
+    "volume": "63",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.eist.2026.101223",
+    "url": "https://doi.org/10.1016/j.eist.2026.101223",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Environmental Innovation and Societal Transitions",
+    "title": "Crossing the river by feeling the stones: Green technological transformation in national oil companies",
+    "authors": [
+      "Giovanni Tagliani"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-03-01",
+    "publication_date_clean": "2027-03-01",
+    "volume": "63",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.eist.2026.101230",
+    "url": "https://doi.org/10.1016/j.eist.2026.101230",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Environmental Innovation and Societal Transitions",
+    "title": "Responsibilization games: a framework to study how actors negotiate responsibilities in sustainability transitions",
+    "authors": [
+      "Jens Koehrsen"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-03-01",
+    "publication_date_clean": "2027-03-01",
+    "volume": "63",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.eist.2026.101229",
+    "url": "https://doi.org/10.1016/j.eist.2026.101229",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [
+      "sustainability"
+    ],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Environmental Innovation and Societal Transitions",
+    "title": "Brokering for autonomy: Ecologies of intermediation in grassroots innovation in the global South",
+    "authors": [
+      "Pablo Ayala-Villalobos"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-03-01",
+    "publication_date_clean": "2027-03-01",
+    "volume": "63",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.eist.2026.101246",
+    "url": "https://doi.org/10.1016/j.eist.2026.101246",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [
+      "Global South"
+    ],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Research Policy",
+    "title": "From connectivity to capability: The impact of structured support on internet use in underserved areas",
+    "authors": [
+      "Hilal Atasoy"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-03-01",
+    "publication_date_clean": "2027-03-01",
+    "volume": "56",
+    "issue": "2",
+    "abstract": "",
+    "doi": "10.1016/j.respol.2026.105668",
+    "url": "https://doi.org/10.1016/j.respol.2026.105668",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Research Policy",
+    "title": "Leaders and laggards: Examining R&D efficiency and the demand for external technology",
+    "authors": [
+      "Clinton Ofoedu",
+      "Ching T. Liao",
+      "Solon Moreira",
+      "Thomas Maximilian Klueter"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-03-01",
+    "publication_date_clean": "2027-03-01",
+    "volume": "56",
+    "issue": "2",
+    "abstract": "",
+    "doi": "10.1016/j.respol.2026.105670",
+    "url": "https://doi.org/10.1016/j.respol.2026.105670",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Research Policy",
+    "title": "Reinterpreting economic complexity in multiple dimensions",
+    "authors": [
+      "Önder Nomaler",
+      "Bart Verspagen"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-03-01",
+    "publication_date_clean": "2027-03-01",
+    "volume": "56",
+    "issue": "2",
+    "abstract": "",
+    "doi": "10.1016/j.respol.2026.105669",
+    "url": "https://doi.org/10.1016/j.respol.2026.105669",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Research Policy",
+    "title": "Technological change with constrained prior-technology displacement: The case of tissue-specific drug discovery to treat cancer",
+    "authors": [
+      "M. Lourdes Sosa",
+      "Roberto M. Fernandez",
+      "Andrew W. Lo"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-03-01",
+    "publication_date_clean": "2027-03-01",
+    "volume": "56",
+    "issue": "2",
+    "abstract": "",
+    "doi": "10.1016/j.respol.2026.105664",
+    "url": "https://doi.org/10.1016/j.respol.2026.105664",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Research Policy",
+    "title": "The moving optimum: How internal organizing and market opening reshape cognitive distance in knowledge search–Sonera, 1980–2010",
+    "authors": [
+      "Henrik Sievers",
+      "Albena Björck",
+      "Antti Ainamo",
+      "Jari Salo"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-03-01",
+    "publication_date_clean": "2027-03-01",
+    "volume": "56",
+    "issue": "2",
+    "abstract": "",
+    "doi": "10.1016/j.respol.2026.105671",
+    "url": "https://doi.org/10.1016/j.respol.2026.105671",
+    "collection_date": "2026-12-07",
     "grade": "C",
     "keyword_matches": [],
     "source_type": "crossref",
@@ -1650,6 +2156,102 @@
     "url": "https://doi.org/10.1016/j.ecolecon.2026.109268",
     "collection_date": "2026-10-26",
     "grade": "C",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Global Environmental Change",
+    "title": "Weak correlations between egoistic value and pro-environmental behavior: Evidence from over a quarter million participants",
+    "authors": [
+      "Xiaobin Lou",
+      "Liman Man Wai Li"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-02-01",
+    "publication_date_clean": "2027-02-01",
+    "volume": "102",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.gloenvcha.2026.103265",
+    "url": "https://doi.org/10.1016/j.gloenvcha.2026.103265",
+    "collection_date": "2026-12-07",
+    "grade": "B",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Global Environmental Change",
+    "title": "Beyond capacity: The structural roots of Europe's transition vulnerability",
+    "authors": [
+      "Sigit Perdana",
+      "Federica Prioglio",
+      "Marc Vielle"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-02-01",
+    "publication_date_clean": "2027-02-01",
+    "volume": "102",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.gloenvcha.2026.103261",
+    "url": "https://doi.org/10.1016/j.gloenvcha.2026.103261",
+    "collection_date": "2026-12-07",
+    "grade": "B",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Global Environmental Change",
+    "title": "From traps to opportunities: Mainstreaming nature-based solutions in Mediterranean cities and regions",
+    "authors": [
+      "Niki Frantzeskaki",
+      "Erich Wolff",
+      "Katharina Hölscher",
+      "Ana Pastore Garcia",
+      "Xiadani Duffing Romero",
+      "Alexandra Tsatsou",
+      "Anacleto Rizzo",
+      "Marco Hartl",
+      "Eleutheria Nikitara",
+      "Kostas Christofakis",
+      "Martha Atsikpasi",
+      "Panagiotis Paraskeuas",
+      "Socratis Boutsis",
+      "Giovanna Faedda",
+      "Luigi Ledda",
+      "Lara Riguccio",
+      "Gaia Militello",
+      "Giuseppe Cirelli",
+      "Liviana Sciuto",
+      "Feliciana Licciardello",
+      "Marie Caroline Vallon",
+      "Nieves Ibarra Ibañez",
+      "João Sardinha",
+      "Cristina Carriço",
+      "Dulce Serranito",
+      "Bircan Ayten",
+      "Gülşah Ünsalan",
+      "Ahmet Toker",
+      "Tulya Su Güven",
+      "Charis Theocharous",
+      "Giorgos Georgiou",
+      "Kontantina Lortzie",
+      "Constantinos Noutsopoulos",
+      "Simos Malamis"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-02-01",
+    "publication_date_clean": "2027-02-01",
+    "volume": "102",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.gloenvcha.2026.103266",
+    "url": "https://doi.org/10.1016/j.gloenvcha.2026.103266",
+    "collection_date": "2026-12-07",
+    "grade": "B",
     "keyword_matches": [],
     "source_type": "crossref",
     "crossref_enriched": true
@@ -3844,6 +4446,188 @@
     "collection_date": "2026-11-30",
     "grade": "C",
     "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Environmental Innovation and Societal Transitions",
+    "title": "A Swedish model for a just transition? Challenges to procedural justice in the transition of the Swedish transport sector",
+    "authors": [
+      "Henner Busch",
+      "Eric Brandstedt",
+      "Maria Xylia",
+      "Björn Nykvist",
+      "Claudia Strambo",
+      "Lisa Dalklint",
+      "Jindan Gong",
+      "Sirin Celik",
+      "Saskia Gullstrand"
+    ],
+    "publication_year": 2027,
+    "publication_date": "2027-01-01",
+    "publication_date_clean": "2027-01-01",
+    "volume": "62",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.eist.2026.101221",
+    "url": "https://doi.org/10.1016/j.eist.2026.101221",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Environmental Innovation and Societal Transitions",
+    "title": "Editorial Board",
+    "authors": [],
+    "publication_year": 2027,
+    "publication_date": "2027-01-01",
+    "publication_date_clean": "2027-01-01",
+    "volume": "62",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/s2210-4224(26)00134-6",
+    "url": "https://doi.org/10.1016/s2210-4224(26)00134-6",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Science, Technology, & Human Values",
+    "title": "The Unvaccinated Insider: Doing and Undoing Marginalization Through COVID-19 Vaccination Categories",
+    "authors": [
+      "Lea Lösch"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-04T11:02:12Z",
+    "publication_date_clean": "2026-12-04",
+    "volume": "",
+    "issue": "",
+    "abstract": "COVID-19 vaccination status emerged as a new social category that gained societal relevance and became grounds for differentiation and marginalization within months. This study examines the processes of marginalization that emerge from the enactment of novel social categories, focusing on COVID-19 vaccination status. Drawing on Stefan Hirschauer's framework of “Doing and Undoing Differences,” which seeks to de-reify social categorization by foregrounding the practices through which differences are produced and undone, I analyze how COVID-19 vaccination status categories are done and undone, and how these processes contribute to marginalization. Empirically, I draw on material from 2021 and 2022: dialogue sessions with Dutch citizens about COVID-19 vaccination, and autoethnographic material from my experience as a researcher not vaccinated against COVID-19 working on a project integrating stakeholders’ experiential knowledge into the Dutch COVID-19 vaccination guideline. I identify four dimensions through which vaccination status categories are enacted and undone: valuation and characterization, institutional differentiation, social relationships, and dialogue. Strategies of undoing can challenge the distinctions through which marginalization is produced, rather than merely accommodating those positioned as different. This shifts attention toward the agency involved in maintaining and destabilizing categories and suggests that addressing marginalization can involve collectively questioning and undoing the practices through which classification systems are reproduced.",
+    "doi": "10.1177/01622439261506809?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/01622439261506809?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [
+      "STS",
+      "valuation"
+    ],
+    "source_type": "rss",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Science and Public Policy",
+    "title": "Crowding out or mutually beneficial? Dual effects of academic entrepreneurship on research performance in universities",
+    "authors": [
+      "Lei Gong",
+      "Xuhua Chang",
+      "Qiang Chen",
+      "Hairui Liu"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-04",
+    "publication_date_clean": "2026-12-04",
+    "volume": "",
+    "issue": "",
+    "abstract": "Abstract Prior research indicates academic entrepreneurship has both crowding-out and beneficial effects on research. This study examines these dual effects within the context of Chinese universities, incorporating country-specific heterogeneity into the analysis. Using panel data from 8,075 faculty members across five universities in Shanghai, this paper employs regression models to investigate the interplay between academic entrepreneurship and research performance. The findings reveal that 8.41% of faculty members engage in academic entrepreneurial activities. These individuals outperform in securing National Natural Science Foundation of China (NSFC) grants and patent applications but lag in journal publications. Notably, faculty involvement in for-profit enterprises enhances both publication and patent performance while reducing NSFC grant success. We interpret these outcomes through the lens of hybrid role identity, suggesting that faculty reallocate cognitive and temporal resources to balance conflicting institutional logic. The study concludes that mutually beneficial effects prevail and offers policy implications for managing faculty role duality.",
+    "doi": "10.1093/scipol/scag071",
+    "url": "https://doi.org/10.1093/scipol/scag071",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Public Understanding of Science",
+    "title": "Populist Science and the Discursive Politics of ‘Make America Healthy Again’",
+    "authors": [
+      "Norah MacKendrick"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-03T10:40:30Z",
+    "publication_date_clean": "2026-12-03",
+    "volume": "",
+    "issue": "",
+    "abstract": "Globally, resistance towards institutionalised science is aligning with far right and populist political movements. Through the institutionalisation of the ‘Make America Healthy Again’, Donald Trump’s second presidential term combines anti-science sentiment and far-right populism in unique ways that deserve closer analytical attention. This paper examines the logic that drives the ‘Make America Healthy Again’ approach to science by analysing the discursive politics of official communications published during the first year of the second Trump administration. It finds that key ‘Make America Healthy Again’ actors root their claims in a ‘populist science’ that speaks the language of science while claiming to disembed knowledge systems from corrupt institutions that harm ordinary people. Rather than produce a science for the people, ‘Make America Healthy Again’ rhetorically consolidates control over what counts as legitimate expertise. The paper demonstrates how populist science functions as a governance strategy that reconfigures the boundaries of legitimate expertise to align with nationalist and anti-regulatory politics.",
+    "doi": "10.1177/09636625261503933?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/09636625261503933?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [
+      "expertise"
+    ],
+    "source_type": "rss",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Public Understanding of Science",
+    "title": "A First Study of Statisticians’ Public Engagement to Improve Public Statistical Literacy",
+    "authors": [
+      "Fabienne Crettaz von Roten"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-03T11:16:51Z",
+    "publication_date_clean": "2026-12-03",
+    "volume": "",
+    "issue": "",
+    "abstract": "Following the COVID-19 pandemic, the Swiss Science Academies published a Data Literacy Charter calling for enhanced public statistical literacy and the involvement of statisticians. This research note aims to document the level of public engagement (PE) among statisticians and to explore a new predictor: perceptions of statisticians. A survey of Swiss statisticians indicates an average of around six PE activities per year, with 80% of statisticians having participated in at least one activity. However, only a quarter of them popularise ‘always or sometimes’ statistical concepts or methods during these occasions. Among eight perceptions measured, ‘intelligent’ is the most prominent trait, while ‘good communicator’ is the least prominent. These traits defined three factors: Integrity, Competence and Openness. Openness is the only factor unevenly distributed across the status of popularisers ( p = .0097), which aligns with the psychological literature on personality. These results highlight opportunities to develop strategies for improving public statistical literacy.",
+    "doi": "10.1177/09636625261507552?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/09636625261507552?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [
+      "public engagement"
+    ],
+    "source_type": "rss",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Science Communication",
+    "title": "Applying the Misinformation Response Model in AI-Modified Doctor Messages: Effects on Trust and Knowledge",
+    "authors": [
+      "Qiwei Luna Wu",
+      "Jingbo Meng",
+      "Joana Videira"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-03T08:56:25Z",
+    "publication_date_clean": "2026-12-03",
+    "volume": "",
+    "issue": "",
+    "abstract": "Patients with chronic conditions often rely on online health information (OHI) but rarely discuss it with clinicians. Guided by the Misinformation Response Model, this experiment used a 2 × 2 design to examine whether artificial intelligence (AI)-modified clinician messages improved trust and knowledge among 502 adults with diabetes. AI-modified messages increased trust through perceived effort, credibility, empathy, and relational closeness. AI-modified messages enhanced participants’ knowledge of the clinician’s recommendations, although the magnitude of this effect varied across the health scenarios in the exploratory robustness analysis. Theory-informed AI may strengthen patient education and misinformation resilience without undermining relational trust.",
+    "doi": "10.1177/10755470261507288?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/10755470261507288?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [
+      "trust"
+    ],
+    "source_type": "rss",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Environmental Politics",
+    "title": "Up and down with climate change: public attention and media coverage in the United States, 2004–2024",
+    "authors": [
+      "Deborah Lynn Guber"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-02",
+    "publication_date_clean": "2026-12-02",
+    "volume": "",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1080/09644016.2026.2765104",
+    "url": "https://doi.org/10.1080/09644016.2026.2765104",
+    "collection_date": "2026-12-07",
+    "grade": "C",
+    "keyword_matches": [
+      "climate change"
+    ],
     "source_type": "crossref",
     "crossref_enriched": true
   },
@@ -6773,6 +7557,503 @@
     "crossref_enriched": true
   },
   {
+    "journal_name": "Science Communication",
+    "title": "Antacid or Natural Medicine for the Ocean? Effects of Metaphors on Perceptions of Marine CO2 Removal",
+    "authors": [
+      "Femke van Bruggen",
+      "W. Gudrun Reijnierse",
+      "Tim Groot Kormelink",
+      "Elliott Hoey",
+      "Hedwig te Molder"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-01T10:12:06Z",
+    "publication_date_clean": "2026-12-01",
+    "volume": "",
+    "issue": "",
+    "abstract": "This study examined whether medical metaphors shape perceptions of ocean alkalinity enhancement (OAE), a marine CO 2 removal technique. We conducted a between-subjects experiment, manipulating metaphors and sources, while including Aversion to Tampering with Nature (ATN) as a moderator for five outcomes. Quantitative results were complemented with qualitative thought-listing data. The “natural medicine” metaphor reduced perceived tampering and increased perceived safety. Source credibility did not affect any of the outcomes and ATN predicted perceptions of OAE, rather than serving as a moderator of metaphor framing. These findings reinforce the role of values in shaping responses to contested technologies.",
+    "doi": "10.1177/10755470261504010?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/10755470261504010?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [],
+    "source_type": "rss",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Science, Technology, & Human Values",
+    "title": "Against Wakanda: Following the Light of the “African” Internet",
+    "authors": [
+      "Jess Auerbach Jahajeeah"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-01T10:34:23Z",
+    "publication_date_clean": "2026-12-01",
+    "volume": "",
+    "issue": "",
+    "abstract": "This article draws attention to real-world innovation in digital systems in Africa. It writes against “Wakanda,” the fictitious country developed by the Marvel comic franchise, and toward attention to the many nuanced ways in which contemporary technologies are being created, contested, and expanded by local actors in Africa. Using patchwork ethnography and the concept of portals, this article journeys through the glass in optical fiber that increasingly enmeshes the globe through the cables that carry the internet. Through this process, it engages Mertech Marine, Angola Cables, sugarcane in Mauritius, and the complex work of the Leon Thevenin , Africa's only dedicated fiber optic cable repair ship. It argues that identifying and recognizing nuanced digital practice and leadership from within specific African countries compels an acknowledgment that the African continent is far from a digital terra nullius ripe for (ongoing) plunder.",
+    "doi": "10.1177/01622439261504099?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/01622439261504099?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [],
+    "source_type": "rss",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Environmental Communication",
+    "title": "When Norms Are Changing: How Financial Benefits Shape the Effectiveness of Dynamic Norm Messages",
+    "authors": [
+      "Miyeon Kim",
+      "Nancy Rhodes"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-01",
+    "publication_date_clean": "2026-12-01",
+    "volume": "",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1080/17524032.2026.2765716",
+    "url": "https://doi.org/10.1080/17524032.2026.2765716",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Science as Culture",
+    "title": "Counter-promise storylines in the construction of the promise of small modular nuclear reactors in the UK",
+    "authors": [
+      "Hanna-Mari Husu",
+      "Markku Lehtonen"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-01",
+    "publication_date_clean": "2026-12-01",
+    "volume": "",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1080/09505431.2026.2760808",
+    "url": "https://doi.org/10.1080/09505431.2026.2760808",
+    "collection_date": "2026-12-07",
+    "grade": "B",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Global Environmental Change",
+    "title": "Modelling the impact of future temperature changes on child health in African cities under climate scenarios",
+    "authors": [
+      "Filiz Karakas",
+      "Ana Bonell",
+      "Shunmay Yeung",
+      "Cherie Part",
+      "Rachel Juel",
+      "Sari Kovats",
+      "Shakoor Hajat",
+      "Robert Hughes",
+      "James Milner"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-01",
+    "publication_date_clean": "2026-12-01",
+    "volume": "101",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.gloenvcha.2026.103263",
+    "url": "https://doi.org/10.1016/j.gloenvcha.2026.103263",
+    "collection_date": "2026-12-07",
+    "grade": "B",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Energy Research & Social Science",
+    "title": "Understanding power in public lighting transitions in informal settlements through critical making as a co-design approach",
+    "authors": [
+      "Andrew Earl",
+      "Yael Borofsky",
+      "Fabrizio Ceschin",
+      "Imke De Kock"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-01",
+    "publication_date_clean": "2026-12-01",
+    "volume": "142",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.erss.2026.105102",
+    "url": "https://doi.org/10.1016/j.erss.2026.105102",
+    "collection_date": "2026-12-07",
+    "grade": "B",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Energy Research & Social Science",
+    "title": "Too cool to heat: A multi-case analysis on failures to transformational change in ten aqua thermal energy pilots",
+    "authors": [
+      "Thomas Hoppe",
+      "Sara Brogaard",
+      "Nthabiseng Mohlakoana",
+      "Annsofie Micallef Nilsson",
+      "Barry Ness"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-01",
+    "publication_date_clean": "2026-12-01",
+    "volume": "142",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.erss.2026.105113",
+    "url": "https://doi.org/10.1016/j.erss.2026.105113",
+    "collection_date": "2026-12-07",
+    "grade": "B",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Energy Research & Social Science",
+    "title": "Not just bills: Mapping multidimensional energy deprivation in Germany and Spain",
+    "authors": [
+      "María María Ibañez Martín",
+      "Yormy Eliana Melo Poveda",
+      "Federico Nastasi"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-01",
+    "publication_date_clean": "2026-12-01",
+    "volume": "142",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.erss.2026.105101",
+    "url": "https://doi.org/10.1016/j.erss.2026.105101",
+    "collection_date": "2026-12-07",
+    "grade": "B",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Energy Research & Social Science",
+    "title": "Socio-technical barriers to decarbonising Australia's extractive industries: A multi-level perspective on rigid and volatile regimes",
+    "authors": [
+      "Riasat Noor"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-01",
+    "publication_date_clean": "2026-12-01",
+    "volume": "142",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.erss.2026.105096",
+    "url": "https://doi.org/10.1016/j.erss.2026.105096",
+    "collection_date": "2026-12-07",
+    "grade": "B",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Energy Research & Social Science",
+    "title": "The social media landscape of low-carbon energy: Evidence from TikTok and YouTube across seven western countries",
+    "authors": [
+      "Marcos Echevarria-Eirea",
+      "Julià Tudó-Cisquella"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-01",
+    "publication_date_clean": "2026-12-01",
+    "volume": "142",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.erss.2026.105106",
+    "url": "https://doi.org/10.1016/j.erss.2026.105106",
+    "collection_date": "2026-12-07",
+    "grade": "B",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Energy Research & Social Science",
+    "title": "Synthetic fuels in the African kitchen? Social acceptance of e-fuel innovation for clean cooking",
+    "authors": [
+      "Rodgers Kawooya",
+      "Peta Wolpe",
+      "Britta Rennkamp"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-01",
+    "publication_date_clean": "2026-12-01",
+    "volume": "142",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.erss.2026.105107",
+    "url": "https://doi.org/10.1016/j.erss.2026.105107",
+    "collection_date": "2026-12-07",
+    "grade": "B",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Energy Research & Social Science",
+    "title": "When information is not enough: Belief updating, motivation, and household cooling intentions under deliberation",
+    "authors": [
+      "Natalia Borzino",
+      "Samuel Chng",
+      "Sarah Hian May Chan",
+      "Yixuan Tay",
+      "Dolphie Bou",
+      "Khant Min Naing",
+      "Harvey Neo"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-01",
+    "publication_date_clean": "2026-12-01",
+    "volume": "142",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.erss.2026.105114",
+    "url": "https://doi.org/10.1016/j.erss.2026.105114",
+    "collection_date": "2026-12-07",
+    "grade": "B",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Energy Research & Social Science",
+    "title": "Hidden energy poverty among older adults: Thermal performance, urban accessibility, and affordability in senior social housing",
+    "authors": [
+      "Héctor Hernández",
+      "Valentina Cortés-Urra",
+      "Freddy Yáñez"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-01",
+    "publication_date_clean": "2026-12-01",
+    "volume": "142",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.erss.2026.105109",
+    "url": "https://doi.org/10.1016/j.erss.2026.105109",
+    "collection_date": "2026-12-07",
+    "grade": "B",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Energy Research & Social Science",
+    "title": "Frozen in time and place: Energy poverty as infrastructural path dependence and uneven development in Sweden",
+    "authors": [
+      "Jack Vahnberg",
+      "Mikael Mangold",
+      "Tim Johansson",
+      "Jenny von Platten"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-01",
+    "publication_date_clean": "2026-12-01",
+    "volume": "142",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.erss.2026.105112",
+    "url": "https://doi.org/10.1016/j.erss.2026.105112",
+    "collection_date": "2026-12-07",
+    "grade": "B",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Energy Research & Social Science",
+    "title": "Decentralised energy planning for sustainable development: Challenges and best practices in a polycentric governance system",
+    "authors": [
+      "Alycia Leonard",
+      "Beatrice Stockport",
+      "Daniel Mutia Mwendwa",
+      "Sam Bickersteth",
+      "Mashekwa Maboshe",
+      "Martin Mutembei",
+      "Stephanie Hirmer"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-01",
+    "publication_date_clean": "2026-12-01",
+    "volume": "142",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.erss.2026.105108",
+    "url": "https://doi.org/10.1016/j.erss.2026.105108",
+    "collection_date": "2026-12-07",
+    "grade": "B",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Energy Research & Social Science",
+    "title": "Recognition without remedy: Judicial orders, state override, and indigenous exclusion in Bolivia's lithium industrialization",
+    "authors": [
+      "Godwin Affizie",
+      "Felix Senior Obeng",
+      "Lisa Yeboah",
+      "Kelvin Kwadwo Ampah",
+      "Franklin Abeiku Siaw Benyin",
+      "Benjamin Frimpong Agyei",
+      "Michael Lambongo"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-12-01",
+    "publication_date_clean": "2026-12-01",
+    "volume": "142",
+    "issue": "",
+    "abstract": "",
+    "doi": "10.1016/j.erss.2026.105119",
+    "url": "https://doi.org/10.1016/j.erss.2026.105119",
+    "collection_date": "2026-12-07",
+    "grade": "B",
+    "keyword_matches": [],
+    "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Social Studies of Science",
+    "title": "In Memoriam: Mario Biagioli, Michel Callon, Adele Clarke, Sandra Harding, Andrew Lakoff, Michael Mulkay, and Ian Hacking",
+    "authors": [
+      "Sergio Sismondo"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-30T11:08:43Z",
+    "publication_date_clean": "2026-11-30",
+    "volume": "56",
+    "issue": "6",
+    "abstract": ", Volume 56, Issue 6, Page 954-956, December 2026.",
+    "doi": "10.1177/03063127261506432?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/03063127261506432?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [],
+    "source_type": "rss",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Social Studies of Science",
+    "title": "Mulkay Has Gone Now … In Memoriam, Michael Mulkay",
+    "authors": [
+      "Malcolm Ashmore"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-30T11:08:43Z",
+    "publication_date_clean": "2026-11-30",
+    "volume": "56",
+    "issue": "6",
+    "abstract": ", Volume 56, Issue 6, Page 947-953, December 2026.",
+    "doi": "10.1177/03063127261505863?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/03063127261505863?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [],
+    "source_type": "rss",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Science Communication",
+    "title": "Beyond Scientists’ Control: Portraits of Indigenous Scientists and the Detrimental Effects of Conflict-Oriented News Frames on Americans’ Stereotype Perceptions and Environmental Policy Attitudes",
+    "authors": [
+      "Ryan N. Comfort",
+      "Nicholas Browning"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-30T07:33:09Z",
+    "publication_date_clean": "2026-11-29",
+    "volume": "",
+    "issue": "",
+    "abstract": "We examine effects of courtesy source portraits of Indigenous scientists and framing of conservation policy in news stories on public attitudes toward Indigenous peoples and conservation policy. We conducted a pretest and two experimental studies, finding that increased visibility of Indigenous scientists may improve general stereotype perceptions of Indigenous peoples, but journalistic framing choices have a stronger effect on attitudes toward conservation policy and Indigenous participation in environmental governance. Increases in perceived scientist warmth and competence had marginal effects compared with news frames suggesting conflict between environmental and economic priorities.",
+    "doi": "10.1177/10755470261508035?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/10755470261508035?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [
+      "STS"
+    ],
+    "source_type": "rss",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Social Studies of Science",
+    "title": "Vectors of Disclosure: Scenarios, Taxonomies, and the Mode of Existence of Environmental KPIs",
+    "authors": [
+      "Alessandro Maresca"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-27T09:03:40Z",
+    "publication_date_clean": "2026-11-27",
+    "volume": "",
+    "issue": "",
+    "abstract": "Environmental Key Performance Indicators (KPIs) now organize corporate disclosure across climate, biodiversity, and nature-related financial risk. This article follows carbon indicators beyond the moment of commensuration analysed in MacKenzie’s Making Things the Same . Drawing on the work of Simondon, it treats KPIs as technical objects whose actionability depends on an associated milieu of scenarios, taxonomies, spatial identifiers, and machine-readable infrastructures that sustain, and are sustained by, the indicator’s operation. I develop the concept of vectorization to analyse the process by which a KPI ceases to be a reported number and becomes a cross-layer operator, allocating obligations through time and travelling across standards, audit workpapers, and regulatory filings. Climate indicators have been substantially vectorized through their coupling to IPCC-consistent pathways, transition plans, and mandatory reporting standards. The regime improved, one might say, not by making things the same, but by making them different. Biodiversity indicators, by contrast, remain unevenly concretized: The European disclosure architecture is formally homologous across topics, but the supporting milieu is still under construction. I argue that this asymmetry is infrastructural rather than metaphysical, and read emerging responses—stepwise assessment procedures, the mitigation hierarchy, environmental DNA pipelines—as forms of procedural vectorization . The central claim is that the crisis of sustainability reporting is less a deficit of data than a struggle over the technical environments required to sustain comparable facts.",
+    "doi": "10.1177/03063127261505797?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/03063127261505797?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [
+      "sustainability",
+      "biodiversity"
+    ],
+    "source_type": "rss",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Science, Technology, & Human Values",
+    "title": "Legacy Medical Collections and the “Bioconscripted Dead”",
+    "authors": [
+      "Órla O’Donovan"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-27T05:33:24Z",
+    "publication_date_clean": "2026-11-27",
+    "volume": "",
+    "issue": "",
+    "abstract": "This article and its conceptualization of the “bioconscripted dead” emerge from the empirical, theoretical, and speculative research of the Living Well with the Dead Research Collective at University College Cork in Ireland, of which I am a member. I offer the concept as a sensitizing prism through which legacy medical collections—and the dead whose bodies were used to produce them—can be understood, looked at and encountered differently, expanding the parameters of bioethical concerns they provoke. Internationally, these collections and their status as teaching objects are the focus of growing public contention. The “bioconscripted dead” draws attention to the ongoing violent technoscientific processes that can be involved in transforming parts of dead bodies into museum objects and teaching tools. The concept provokes questions about the intersections of close historical entanglements of militarism and medicine, the ongoing force of biopolitical imperatives in the war on disease , the everyday wars waged on members of subordinated groups, and the erasure of the traces of bioconscription's own violent execution that render many of the enlisted dead unknowable. I consider the potential of the concept of bioconscripted dead to help counter institutional forgetting, disappearing acts, and ignorance production within museums and elsewhere, and open other possible futures for collections.",
+    "doi": "10.1177/01622439261505325?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/01622439261505325?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [],
+    "source_type": "rss",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Science, Technology, & Human Values",
+    "title": "When Scientists Do Financial Work: Reinsurance After the Tsunami",
+    "authors": [
+      "Andrew Moon"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-27T05:33:50Z",
+    "publication_date_clean": "2026-11-27",
+    "volume": "",
+    "issue": "",
+    "abstract": "This article offers an account of earth scientists in Indonesia who entered the reinsurance industry (insurance for insurers) after the 2004 Indian Ocean earthquake and tsunami. Focusing on the models and geophysical locales that featured in their work, I follow how interoperability appeared as an aim these scientists pursued and at times declined. Their efforts invite a conversation about interoperability as a form of cooperation, both in reinsurance and in science studies. I argue that this case provides insight into the varied ways insurability (what counts as insurable) is worked out, a process that establishes some of the practical relations through which risk and liability are governed and valued on a transforming Earth.",
+    "doi": "10.1177/01622439261481580?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/01622439261481580?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [
+      "STS"
+    ],
+    "source_type": "rss",
+    "crossref_enriched": true
+  },
+  {
     "journal_name": "Environmental Politics",
     "title": "Dark shades of green: the interplay between the far-right and centre-right environmental Politics in Southern Europe",
     "authors": [
@@ -6813,6 +8094,128 @@
     "grade": "C",
     "keyword_matches": [],
     "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Public Understanding of Science",
+    "title": "Curating Trust: Education, Museum Visits, and Trust in Scientists",
+    "authors": [
+      "Alexandra Valerie Dicks",
+      "Ricarda Ullrich",
+      "Martin Merkt",
+      "Gun-Brit Thoma",
+      "Kathrin Grotz",
+      "Patricia Rahemipour",
+      "Olaf Köller"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-27T05:16:01Z",
+    "publication_date_clean": "2026-11-26",
+    "volume": "",
+    "issue": "",
+    "abstract": "Trust in scientists is an indispensable condition in a modern knowledge society. Yet, the role of informal learning in museums in shaping trust is not well understood. We investigated how formal education and museum visit frequency relate to trust in scientists using two large data sets: one sample was drawn from a German-speaking population ( N = 1,066), and the other from visitors to 22 German and Austrian museums ( N = 14,026). Regression analyses showed a positive association between formal education and trust in scientists. Notably, we found a significant interaction between formal and informal education, indicating that the positive association between formal education and trust was weaker among more frequent museum visitors. Effects varied across museum types, underscoring the importance of institutional context. Our study highlights the potential of cultural and informal learning to help reduce educational inequalities in trust in scientists and promote more inclusive trust relationships.",
+    "doi": "10.1177/09636625261494473?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/09636625261494473?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [
+      "STS",
+      "trust"
+    ],
+    "source_type": "rss",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Science, Technology, & Human Values",
+    "title": "Critical Fitting: Pedagogy for Confronting Colonial Dynamics in Fashion",
+    "authors": [
+      "Olivia Hegarty",
+      "Cian O’Donovan",
+      "Sara Chong Kwan",
+      "Luke Stevens"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-26T12:32:55Z",
+    "publication_date_clean": "2026-11-26",
+    "volume": "",
+    "issue": "",
+    "abstract": "The simplification and standardization of fit is critical to fashion's ability to sell, ship, and scale products globally. Vocational teaching sustains this, tying fit to harmful colonial dynamics in industry. We ask how sensory embodied methods can confront these dynamics in fashion education. Across fifteen workshops, we developed critical fitting , in which fashion design students and educators, guided by prompt cards, wrap, cut, mark, and walk with garments as they are worn. Reporting from workshops in London and Berlin, we show that shifting fitting practices from how a garment looks to how it feels brings in the wearer's sensory embodied knowledge, usually excluded from orthodox fittings. We contribute to Science and Technology Studies scholarship in three ways. Pedagogically, small changes in technical routines redistribute epistemic authority, opening space in classrooms for decolonial practices without presupposing a discursive decolonial frame. Methodologically, critical fitting is a compositional and sensory embodied intervention that surfaces tacit, world-specific, bodily know-how. Conceptually, we reframe fit as an ontological question of which worlds fashion enacts, confronting the “one-world world” sedimented in industry standards. Diversifying who is represented in fittings leaves that world intact. Critical fitting treats fit as a practice that makes and therefore might remake worlds differently.",
+    "doi": "10.1177/01622439261508620?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/01622439261508620?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [
+      "science and technology studies",
+      "decolonial"
+    ],
+    "source_type": "rss",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Science Communication",
+    "title": "Work-Related Predictors and Outcomes of Different Forms of Scientists’ Science Communication Motivation—Exploring the Value of Self-Determination Theory in Science Communication Research",
+    "authors": [
+      "Lennart Banse",
+      "Julian Fick",
+      "Friederike Hendriks"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-25T09:03:17Z",
+    "publication_date_clean": "2026-11-25",
+    "volume": "",
+    "issue": "",
+    "abstract": "Using self-determination theory, this study conceptualizes science communication as an emerging professional role for scientists. We examine how organizational support and normative pressure relate to scientists’ motivational regulation and how autonomous and controlled motivation are associated with role prioritization and communication effort. Based on a cross-disciplinary survey of German scientists ( N = 1,331), autonomous motivation was strongly associated with both outcomes, whereas controlled motivation showed no positive associations. Links between workplace factors and motivation were less consistent: organizational support only weakly predicted autonomous motivation, whereas normative and formal pressure were associated with both motivation types. Findings highlight differentiated regulation pathways.",
+    "doi": "10.1177/10755470261492542?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/10755470261492542?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [
+      "science communication",
+      "STS"
+    ],
+    "source_type": "rss",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Science Communication",
+    "title": "Beyond Correcting Misinformation: Science Communication and the Ethical Imperative to Strengthen Information Resilience",
+    "authors": [
+      "Christopher Cummings"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-23T09:50:12Z",
+    "publication_date_clean": "2026-11-23",
+    "volume": "",
+    "issue": "",
+    "abstract": "Science communication operates within information environments shaped by uncertainty, fragmentation, competing values, and information disorder. This conceptual commentary develops information resilience as a system-level capacity to support informed judgment, resist consequential distortion, preserve legitimate uncertainty and disagreement, and adapt as knowledge changes. It advances an ethical imperative for institutions with epistemic and communicative power to strengthen the informational conditions they help shape. Five institutional practices are proposed to strengthen information resilience by making science communication environments more anticipatory, assessable, contestable, responsive, and adaptive.",
+    "doi": "10.1177/10755470261507049?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/10755470261507049?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [
+      "science communication"
+    ],
+    "source_type": "rss",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Social Studies of Science",
+    "title": "‘They Are Not Farmers. … They Are Bug Fixers of Robot Cows’: Automation Creep, Thinking Infrastructures and the Reconfiguration of Farming",
+    "authors": [
+      "Helen Thornham"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-23T10:59:30Z",
+    "publication_date_clean": "2026-11-23",
+    "volume": "",
+    "issue": "",
+    "abstract": "Technological innovation in relation to intensive agriculture is rapidly moving towards precision livestock farming (PLF) where real-time data regarding movement, physiology, and living environments of animals generated from biosensors combine with the Internet of Things and automated technologies to manage animals. These data feed intelligent systems that automate treatment and action, both through nudge features on apps when human intervention is required, and through feedback loops whereby aggregated data prompt automated technologies to adjust settings, or initiate/fulfil processes. In this article, I explore the lived experiences of automation at ‘Fells Farm’ in Yorkshire, UK, mobilizing the term ‘automation creep’ to highlight how the ideologies of automation, data, and labour now shape the everyday life, experiences, and relations of farmers.",
+    "doi": "10.1177/03063127261496272?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/03063127261496272?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [],
+    "source_type": "rss",
     "crossref_enriched": true
   },
   {
@@ -6913,6 +8316,53 @@
     "crossref_enriched": true
   },
   {
+    "journal_name": "Science Communication",
+    "title": "Prevalence or Threat? How Misinformation Interventions Shape Veracity Discernment and Trust in Scientists",
+    "authors": [
+      "Myojung Chung",
+      "S. Mo Jones-Jang",
+      "Betty S. Lai"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-21T06:51:03Z",
+    "publication_date_clean": "2026-11-20",
+    "volume": "",
+    "issue": "",
+    "abstract": "Science misinformation poses two distinct problems: promoting inaccurate scientific beliefs and undermining trust in scientists. Yet little research has examined the psychological mechanisms through which interventions may address both problems. An experiment ( N = 832) compared accuracy prompts and threat-focused and efficacy-focused forewarning, examining perceived misinformation prevalence and threat as mediators. Both forewarning messages increased perceived prevalence and threat, but only threat was associated with better veracity discernment and greater trust in scientists. The findings highlight the importance of distinguishing how widespread misinformation seems from how harmful it feels when examining how interventions shape veracity discernment and trust in scientists.",
+    "doi": "10.1177/10755470261505344?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/10755470261505344?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [
+      "STS",
+      "trust"
+    ],
+    "source_type": "rss",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Science Communication",
+    "title": "A Meaning-Oriented Pathway From Science Fiction to Science Interest: The Role of Entertainment Motivations and Experiences",
+    "authors": [
+      "Yao Yao",
+      "Fangzhou Zhou",
+      "Jian Raymond Rui"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-20T08:24:14Z",
+    "publication_date_clean": "2026-11-20",
+    "volume": "",
+    "issue": "",
+    "abstract": "Characterized by imaginative and futuristic themes of science and technology, science fiction (sci-fi) may foster science interest, yet theory-based empirical evidence remains scant. Drawing on entertainment theories, we conducted a cross-sectional survey (Study 1, N = 517) and a retrospective survey (Study 2, N = 300). Results showed sci-fi engagement bridged both hedonic and eudaimonic motivations to science interest, while only eudaimonic motivation was directly linked to it. Recalling sci-fi (vs. comedy) films elicited stronger eudaimonic appreciation, which predicted heightened intentions to seek science information. Findings suggest that sci-fi can facilitate interest development mainly through a meaning-oriented pathway.",
+    "doi": "10.1177/10755470261504425?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/10755470261504425?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [],
+    "source_type": "rss",
+    "crossref_enriched": true
+  },
+  {
     "journal_name": "Environmental Communication",
     "title": "The Communication and the Conveyor of Concreteness Spillover Effects: An Exploration in the Context of Cover Crop Adoption",
     "authors": [
@@ -6957,6 +8407,51 @@
       "climate change"
     ],
     "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Science Communication",
+    "title": "When Messages About Science Get Old, Does Humor Make Them New?",
+    "authors": [
+      "Scarlett Sijia Liu",
+      "Nathan Walter"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-20T06:27:31Z",
+    "publication_date_clean": "2026-11-19",
+    "volume": "",
+    "issue": "",
+    "abstract": "In high-choice media environments, repeated persuasive messages often produce message fatigue, marked by disengagement and resistance. This research examines whether humor can mitigate fatigue. Across two studies spanning distinct domains and cultures, findings reveal a conditional role for humor. Study 1 ( N = 268) shows that humor reduces fatigue only among low-trust individuals. Study 2 ( N = 406) demonstrates that effectiveness depends on message design: incongruity humor reduces fatigue more than aggressive humor, particularly when paired with suggestive (vs. imperative) language. Collectively, humor is not a universal remedy but a strategic tool whose impact depends on audience characteristics and message features.",
+    "doi": "10.1177/10755470261503154?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/10755470261503154?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [
+      "trust"
+    ],
+    "source_type": "rss",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Science, Technology, & Human Values",
+    "title": "The Escalating Situation as Device: Encountering Aggression in German Health and Social Welfare Services",
+    "authors": [
+      "Maja Sisnowski"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-19T12:19:59Z",
+    "publication_date_clean": "2026-11-19",
+    "volume": "",
+    "issue": "",
+    "abstract": "A professional approach to aggressive, potentially violent behavior, de-escalation is recommended, trained for, and practiced in many facilities in Germany that provide health and social welfare services. Central to these efforts is the escalating situation: a particular kind of situation that may result in physical violence, is highly interactional, and requires skilled intervention. Through ethnographic fieldwork in Berlin homeless shelters and de-escalation training for staff in health and welfare services, I examine the escalating situation at a conflux of care and security practices. I mobilize Science and Technology Studies scholarship to conceptualize the escalating situation as a device, foregrounding how it is contoured and (de)stabilized through various instances of repetition. Attending to different modalities of repetition, my analysis demonstrates how the escalating situation becomes productive, working as scenario, as experimental space, and as container. Articulating the escalating situation as a device provides a grounded analytical and empirical opening to elucidate how logics of care and security become effective through work with the escalating situation. My case contributes to the study of devices by providing a close empirical examination of (de)stabilizing practices beyond material durability and routinization.",
+    "doi": "10.1177/01622439261502838?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/01622439261502838?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [
+      "science and technology studies"
+    ],
+    "source_type": "rss",
     "crossref_enriched": true
   },
   {
@@ -7024,6 +8519,29 @@
       "climate change"
     ],
     "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Science, Technology, & Human Values",
+    "title": "When Infrastructure is Happening: The Standards Story of SAP",
+    "authors": [
+      "Lisa Conrad",
+      "Hannah Mormann"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-16T02:30:42Z",
+    "publication_date_clean": "2026-11-16",
+    "volume": "",
+    "issue": "",
+    "abstract": "Enterprise Resource Planning (ERP) systems used to manage core business functions—most notably those from SAP—have become the taken-for-granted infrastructure underpinning organizational practice across the globe. Yet the path through which SAP software achieved this pervasive role remains puzzling. Drawing on infrastructure and standards studies, this article recounts how SAP's ERP systems evolved from local innovations in European business computing in the 1970s to the backbone for a majority of organizations in the 2000s. Through a historical and infrastructural lens, and by triangulating published interviews with SAP's founders, technical documents, industry analyses, and software history, we present standards as generative, often unruly agents in infrastructural formation. Rather than stable, contoured, and manageable, the case of SAP points to standards persisting in the form of a thicket that creates, maintains, contests, and unravels infrastructures. While SAP's beginnings are marked by carefully manufactured backward compatibility, its infrastructural status on a global scale presents itself as the product of serendipitous moments of alignment within shifting constellations of interlocking standards. The standards story of SAP refines the underexplored observation of standards acting in a contingent, arbitrary way by demonstrating how to capture interlocking standards and the unruly agency they entail.",
+    "doi": "10.1177/01622439261502525?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/01622439261502525?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [
+      "STS"
+    ],
+    "source_type": "rss",
     "crossref_enriched": true
   },
   {
@@ -7210,6 +8728,27 @@
   },
   {
     "journal_name": "Social Studies of Science",
+    "title": "Personalized Medicine Platforms: Turning the ‘Healthy Sick’ and the ‘Worried Well’ Into Valuable Data",
+    "authors": [
+      "Clémence Pinel",
+      "Mie S. Dam"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-11T09:52:09Z",
+    "publication_date_clean": "2026-11-11",
+    "volume": "",
+    "issue": "",
+    "abstract": "Drawing on ethnographic findings from two cases of personalized medicine – a cohort study curating a data population for knowledge production, and a Phase 1 unit testing anticancer treatments – we discuss how the development of personalized treatments is dependent on the involvement of selected groups of people on the margins of standard care, who either initiate medical treatment earlier or remain in active medical treatment longer than standard care allows. We argue that this ‘expansion of the treatable population’ is integral to the development of personalized medicine, and is enabled by a particular way of organizing healthcare and research through a network of actors. We suggest our two sites function as platforms that, through different forms of care, develop and shape connections among heterogeneous actors including patients, researchers, healthcare professionals and pharmaceutical companies. We outline what it takes for our two sites to be established as platforms, first, by creating ties with selected groups of people, transforming them into research populations, second, by turning these populations into data and third, by making data into valuable assets to generate revenue. To conclude, we reflect on how platformization shapes contemporary public healthcare and research infrastructures, as well as who gets treated and with what.",
+    "doi": "10.1177/03063127261496508?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/03063127261496508?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [],
+    "source_type": "rss",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Social Studies of Science",
     "title": "Good Boy: The GB Virus and the Symbiotic Possibilities of Infectious Disease Research",
     "authors": [
       "Benjamin Hegarty"
@@ -7295,6 +8834,29 @@
     "crossref_enriched": true
   },
   {
+    "journal_name": "Science, Technology, & Human Values",
+    "title": "Environmental Data Justice Futures: Remaking the Right to Know to Center Collective Care and Good Relations in North America",
+    "authors": [
+      "Jessica Varner",
+      "Lourdes Vera"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-10T12:08:48Z",
+    "publication_date_clean": "2026-11-10",
+    "volume": "52",
+    "issue": "1",
+    "abstract": "This thematic collection of Science, Technology, & Human Values titled “Environmental Data Justice Futures” examines how environmental data justice (EDJ) centers and contextualizes data practices to move beyond the good/bad data binary. As a framework, EDJ is rooted in community-based research and praxis, and emerges from the North American Environmental Data and Governance Initiative, drawing on both environmental justice and data justice movements. While EDJ's intellectual roots highlight critiques of regulatory systems and the production of ignorance, its movement toward feminist and Indigenous worldviews guides data practices outside these systems. These articles highlight key themes for EDJ: how communities enact epistemic agency through both acceptance and refusal of research; how practitioners can retool flawed government data with care; and how communities can shift the burdens of proof and obligations to know to those who benefit from disproportionate exposure. Throughout, EDJ is engaged as a living practice that actively reconfigures what counts as data and how it can inform alternative infrastructures. This collection reflects the diversity of approaches and commitments as EDJ continuously transforms through reflexive practices, rather than offering a singular model.",
+    "doi": "10.1177/01622439261496981?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/01622439261496981?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [
+      "environmental justice"
+    ],
+    "source_type": "rss",
+    "crossref_enriched": true
+  },
+  {
     "journal_name": "Science and Public Policy",
     "title": "A matter of timing: temporal misalignments, opportunity spaces, and the rescaling of the fertilizer industry",
     "authors": [
@@ -7341,6 +8903,54 @@
     "grade": "A",
     "keyword_matches": [],
     "source_type": "crossref",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Public Understanding of Science",
+    "title": "Discursive constructions of epistemic authority and boundary-work in a state-sponsored Turkish popular science magazine",
+    "authors": [
+      "Osman Aksit",
+      "Ulku Seher Budak"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-05T06:44:55Z",
+    "publication_date_clean": "2026-11-04",
+    "volume": "",
+    "issue": "",
+    "abstract": "This study examined the discursive construction of epistemic authority of science in a state-supported popular science magazine, in the face of the challenges posed by the post-truth era. The research analyzed how science constructs and negotiates legitimacy through boundary-work and expertise typologies within the relationship among scientists, the state, and citizens. The magazine’s discourse appeared to reinforce scientific certainty and privilege through institutional authorization, methodological rationalization, and state–science alignment. The findings showed science integrated into the national narrative is positioned beyond a technical field as a vehicle for moral and collective responsibility. This reveals a multi-layered legitimization process where the magazine negotiates political priorities while preserving autonomy.",
+    "doi": "10.1177/09636625261496488?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/09636625261496488?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [
+      "STS",
+      "expertise",
+      "responsibility"
+    ],
+    "source_type": "rss",
+    "crossref_enriched": true
+  },
+  {
+    "journal_name": "Science, Technology, & Human Values",
+    "title": "Composting (in) the STS Classroom: Learning to Stay With the Disgusting Other",
+    "authors": [
+      "Daren Shi-chi Leung"
+    ],
+    "publication_year": 2026,
+    "publication_date": "2026-11-05T03:31:06Z",
+    "publication_date_clean": "2026-11-04",
+    "volume": "",
+    "issue": "",
+    "abstract": "Teaching waste poses a pedagogical difficulty: the matter that most demands critical attention is the matter students least want to touch. This article takes that difficulty as the starting point for a critical Science and Technology Studies (STS) pedagogy, asking what happens when disgust is neither managed away nor moralized, but held as a resource for learning. It draws on the redesign of an interdisciplinary course at the intersection of technology and culture in Hong Kong, where a Service Learning practicum placed more than 120 students over four semesters inside a food–waste-cycling network with periurban farms and a zero-waste community group. Reflective essays, group reports, classroom discussion, teaching fieldnotes, and a student focus group trace how aversion loosened into habituation, curiosity, and care as students handled rot, turned piles, and animated soil. I develop the concept of an affective–material device to name how composting makes embodied techniques of learning visible—as material relatedness and as natureculture in practice—and to show the STS classroom being cocreated by educators, students, community partners, and nonhuman actors. Composting the STS classroom names a practice of unlearning the bodies, ideas, matters, and technologies that make and remake waste relations, so that learners might collectively stay (a bit closer) with the trouble.",
+    "doi": "10.1177/01622439261498891?ai=2b4&mi=ehikzz&af=R",
+    "url": "https://journals.sagepub.com/doi/abs/10.1177/01622439261498891?ai=2b4&mi=ehikzz&af=R",
+    "collection_date": "2026-12-07",
+    "grade": "A",
+    "keyword_matches": [
+      "science and technology studies",
+      "STS"
+    ],
+    "source_type": "rss",
     "crossref_enriched": true
   },
   {
@@ -46814,29 +48424,6 @@
     "collection_date": "2026-07-06",
     "grade": "A",
     "keyword_matches": [],
-    "source_type": "rss",
-    "crossref_enriched": true
-  },
-  {
-    "journal_name": "Science, Technology, & Human Values",
-    "title": "Blocks and Overflows of Care: Territorialization and Marine Conservation in the Balearic Sea",
-    "authors": [
-      "Jose A. Cañada"
-    ],
-    "publication_year": 2024,
-    "publication_date": "2024-12-05T07:35:45Z",
-    "publication_date_clean": "2024-12-04",
-    "volume": "",
-    "issue": "",
-    "abstract": "The article expands upon care theory in Science and Technology Studies by attending to marine spaces and practices for conservation of marine and coastal ecosystems. Examining the case of efforts to protect the Mediterranean-endemic seagrass Posidonia oceanica, which the European Union declared a priority habitat in 1992, the article evaluates the concrete impact of a 2018 decree from the Government of the Balearic Islands intended to protect the species in the Balearic Sea. In contrast to the strictly established boundaries that predominate in area-based approaches for marine governance, I analyze two care configurations around Posidonia which allow us to rethink the territorialization of marine space: care “blocks” characterize occasions in which the species-specific emphasis keeps attention away from other systems or species, while care “overflows” denote care spilling over to other systems and species. By thinking these concepts in relation to area-based and species-centered approaches to marine conservation, the article contributes to develop care scholarship, enriching its conceptual repertoire and providing tools to better understand the effects of species-centric environmental policies.",
-    "doi": "10.1177/01622439241299248?ai=2b4&mi=ehikzz&af=R",
-    "url": "https://journals.sagepub.com/doi/abs/10.1177/01622439241299248?ai=2b4&mi=ehikzz&af=R",
-    "collection_date": "2026-07-06",
-    "grade": "A",
-    "keyword_matches": [
-      "science and technology studies",
-      "ecosystem"
-    ],
     "source_type": "rss",
     "crossref_enriched": true
   },
